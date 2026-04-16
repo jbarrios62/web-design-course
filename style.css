@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(194, 211, 251);
+    padding: 3%;
+}
+
+button {
+    background-color: rgb(28, 30, 57);
+    border-radius: 8px;
+    color: white;
+    padding: 2%;
+    cursor: pointer;
+    box-shadow: 4px 4px 2px rgb(33, 27, 80);
+}
+
+h1 {
+    text-shadow: 2px 2px 2px rgb(41, 35, 83);
+}
+
+p {
+    font-weight: bold;
+}
+
+canvas {
+    background-color: white;
+    color: black;
+}
